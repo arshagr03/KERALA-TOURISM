@@ -1,0 +1,69 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Kerala Tourism</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <!-- HERO -->
+        <section class="hero">
+            <h1>Welcome to Kerala 🌴</h1>
+            <p>God’s Own Country</p>
+            <button onclick="showMessage()">Explore</button>
+           
+        </section>
+
+        <!-- MESSAGE -->
+        <p id="message"></p>
+    <section class="places">
+
+        <h2>Top Destinations</h2>
+
+        <div class="place-container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1593693411515-c20261bcad6e">
+                <h3>Munnar</h3>
+                <p>Beautiful hill station with tea plantations 🌄</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944">
+                <h3>Alleppey</h3>
+                <p>Famous for backwaters and houseboats 🚤</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1586348943529-beaae6c28db9">
+                <h3>Wayanad</h3>
+                <p>Green hills, waterfalls and wildlife 🌿</p>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="gallery">
+        <h2> Gallery📸</h2>
+        <div class="gallery-container">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+            <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e">
+
+        </div>
+    </section>
+    <section class="slider">
+        <h2>EXPLORE KERALA</h2>
+        <img id="sliderimage" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+        <br><br>
+        <button onclick="nextImage()">next➡️</button>
+    </section>
+    <script src="script.js"></script>
+    <section class="dark">
+         <button onclick="toggleMode()">🌙 dark mode</button>
+    </section>
+    
+    </body>
+    </html>
